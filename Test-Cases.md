@@ -9,7 +9,7 @@
 4. You should see a success message
 5. If using double opt-in, you should get a confirmation email within minutes.
 
-### TC2.2 Error handling
+### TC1.2 Error handling
 1. Visit a form by the plugin
 2. Fill in `asd@asd` as the email field value.
 3. Hit "submit"
